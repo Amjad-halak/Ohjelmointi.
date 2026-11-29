@@ -4,7 +4,7 @@
 
 ## 📚 Completed Modules & Tasks
 
-### 🔹 Module 1: Interactive JavaScript Programs
+### 🔹 Module 1-2: Interactive JavaScript Programs
 
 - [x] Task 1: Print text to console
 - [x] Task 2: Prompt for name and greet user
@@ -19,32 +19,32 @@
 
 ---
 
-### 🔹 Module 2: Arrays and Functions
+### 🔹 Module 3: Arrays and Functions
 
-- [x] Task 1:
-- [x] Task 2:
-- [x] Task 3:
-- [x] Task 4:
-- [x] Task 5:
-- [x] Task 6:
-- [x] Task 7:
-- [x] Task 8:
-- [x] Task 9:
-- [x] Task 10:
+- [x] Task 1: Reverse array order without reverse()
+- [x] Task 2: Participant list sorted alphabetically
+- [x] Task 3: Dog names list in reverse alphabetical order
+- [x] Task 4: Sort numbers from largest to smallest
+- [x] Task 5: Stop input on duplicate number and sort ascending
+- [x] Task 6: Dice roll function until 6 is rolled
+- [x] Task 7: Custom-sided dice roll function
+- [x] Task 8: Concatenate string array elements (concat function)
+- [x] Task 9: Filter even numbers from an array (even function)
+- [x] Task 10: Voting program for candidates
 
 ---
 
-### 🔹 Module 3: DOM Manipulation and Events
+### 🔹 Module 4: DOM Manipulation and Events
 
-- [x] Task 1:
-- [x] Task 2:
-- [x] Task 3:
-- [x] Task 4:
-- [x] Task 5:
-- [x] Task 6:
-- [x] Task 7:
-- [x] Task 8:
-- [] Task 9:
-- [] Task 10:
+- [x] Task 1: Add HTML list items and class using innerHTML
+- [x] Task 2: Create list items with createElement/appendChild and add class
+- [x] Task 3: Loop through names array and render with innerHTML
+- [x] Task 4: Populate select dropdown options from students array
+- [x] Task 5: Generate article cards from picArray data
+- [ ] Task 6:
+- [ ] Task 7:
+- [ ] Task 8:
+- [ ] Task 9:
+- [ ] Task 10:
 
 ---
