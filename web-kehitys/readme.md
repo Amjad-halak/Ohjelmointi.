@@ -41,10 +41,9 @@
 - [x] Task 3: Loop through names array and render with innerHTML
 - [x] Task 4: Populate select dropdown options from students array
 - [x] Task 5: Generate article cards from picArray data
-- [ ] Task 6:
-- [ ] Task 7:
-- [ ] Task 8:
-- [ ] Task 9:
-- [ ] Task 10:
-
----
+- [x] Task 6: Add click event listener to button to show alert
+- [x] Task 7: Change image source on mouseover and mouseout (hover effect)
+- [x] Task 8: Build a simple calculator using inputs, select dropdown, and click event
+- [x] Task 9: Build a single-input calculator using includes() and split()
+- [x] Task 10: Read first and last name from form on submit using preventDefault()
+- [x] Task 11: Open large image in a modal dialog on article click using showModal() and close()
